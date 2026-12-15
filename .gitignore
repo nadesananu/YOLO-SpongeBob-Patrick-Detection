@@ -1,0 +1,20 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# Large video & hardware-specific TensorRT / export files (>100MB or machine-specific)
+*.engine
+*.onnx
+*.zip
+PatrickStarSpongeBob.mp4
+weights_ncnn_model/
+
+# YOLO temporary runs & secrets
+runs/
+wandb/
+.env
+.DS_Store
+Thumbs.db
